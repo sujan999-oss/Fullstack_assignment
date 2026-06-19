@@ -1,0 +1,27 @@
+<section id="javascript">
+    <h2 class="section-title"> 1. JavaScript</h2>
+
+    <div class="box">
+        <p>JavaScript adds interactivity to web pages.</p>
+
+        <h4 id="text">Click the button to change text</h4>
+
+        <button class="btn btn-warning" onclick="changeText()">
+            Click Me
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 CET138 ePortfolio | Full Stack Development</p>
+</footer>
+
+<script>
+function changeText() {
+    document.getElementById("text").innerHTML =
+        "You successfully changed the text.";
+}
+</script>
+
+</body>
+</html>
